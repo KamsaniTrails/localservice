@@ -1,0 +1,26 @@
+<html>
+    <head>
+        <titile>kids preparation</titile>
+    </head>
+    <body>
+         <!-- this is inline method -->
+        <!-- <button onClick="alert('This is an inline JavaScript aler!')">Click me</button> -->
+        <!-- this is internal method -->
+         <!-- <button onclick="get()">not Click me</button> -->
+         <div id="demo"><b>Bold Text</b> <span style="display: none;">Hidden</span></div>
+    </body>
+    <script>
+        // function get(){
+        //     alert("this is not clickme button");
+        // }
+        let name=prompt("What is ur name?");
+        if(name){
+            alert("Hello,"+name+"!");
+        }
+        else{
+            alert("You didn't enter anything.")
+        }
+        alert(document.getElementById("demo").textContent);
+        console.log(document.getElementById("demo").textContent); 
+    </script>
+</html>
