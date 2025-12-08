@@ -1,0 +1,84 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  min-height: 80px;
+  background: linear-gradient(90deg, #6799da, #d052e9);
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  border-radius: 0 0 15px 15px;
+  flex-wrap: wrap;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  align-content: center;
+}
+
+/* Logo */
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-decoration: none;
+  color: white;
+}
+
+/* Nav links */
+.nav-link {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  font:800;
+  font-style: bold;
+  font-weight: 600;
+}
+
+.nav-link:hover {
+  color: #ffd700;
+}
+
+/* Right section (login/register or user) */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Logged-in user */
+.nav-user {
+  font-weight: 500;
+}
+
+/* Logout button */
+.nav-logout {
+  background: #e4dadb;
+  border: none;
+  color: #131212;
+  padding: 0.4rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.nav-logout:hover {
+  background: #eb989d;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.8rem;
+  }
+  
+  .nav-left, .nav-right {
+    gap: 1rem;
+  }
+}

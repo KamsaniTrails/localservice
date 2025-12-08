@@ -1,0 +1,49 @@
+.admin-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* background-color: #1f2937;  */
+  background-color: rgb(92, 124, 230);
+  /* color: white; */
+  color:black;
+  padding: 10px 20px;
+}
+
+.admin-navbar h2 {
+  margin: 0;
+}
+
+.admin-navbar ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.admin-navbar ul li {
+  margin-left: 20px;
+}
+
+.admin-navbar ul li a {
+  /* color: white; */
+  color:black;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.admin-navbar ul li a:hover {
+  text-decoration: underline;
+}
+
+.logout-btn {
+  background-color: #f7ebeb;
+  color:black;
+  border: none;
+  padding: 5px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background-color: #e7c1c1;
+}

@@ -1,0 +1,126 @@
+/* Container */
+.admin-services-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+}
+
+/* Heading */
+.admin-services-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Add Service Button */
+.add-service-btn {
+  display: block;
+  margin: 0 auto 20px auto;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.add-service-btn:hover {
+  background-color: #0056b3;
+}
+
+/* Form */
+.service-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 30px;
+  justify-content: center;
+  border: 1px solid #ccc;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.service-form input {
+  padding: 10px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.service-form button {
+  padding: 10px 20px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.service-form button:hover {
+  background-color: #1e7e34;
+}
+
+/* Table */
+.services-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.services-table th,
+.services-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+
+.services-table th {
+  background-color: #007bff;
+  color: white;
+}
+
+.services-table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.services-table tr:hover {
+  background-color: #ddd;
+}
+
+/* Table Actions */
+.services-table button {
+  margin: 2px;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  color: white;
+}
+
+.services-table button:first-child {
+  background-color: #ffc107; /* Edit button */
+}
+
+.services-table button:first-child:hover {
+  background-color: #e0a800;
+}
+
+.services-table button:last-child {
+  background-color: #dc3545; /* Delete button */
+}
+
+.services-table button:last-child:hover {
+  background-color: #c82333;
+}
+
+/* Image in table */
+.services-table img {
+  border-radius: 4px;
+  object-fit: cover;
+}

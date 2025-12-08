@@ -1,0 +1,49 @@
+.admin-contacts-container {
+  padding: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+}
+
+.admin-contacts-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.contacts-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.contacts-table th,
+.contacts-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.contacts-table th {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.contacts-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.contacts-table tr:hover {
+  background-color: #f1f1f1;
+}
+
+.completed-btn {
+  padding: 5px 10px;
+  background-color: #ff4d4f;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.completed-btn:hover {
+  background-color: #d9363e;
+}
